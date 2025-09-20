@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Speda</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tambah.html">Tambah Mahasiswa</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid">
+    Tambah Mahasiswa
+  </div>
+
+<form id ="tambah">
+  <div class="col-3">
+    <label for="inputnim" class="form-label">NIM</label>
+    <input type="nim" class="form-control" id="inputnim">
+  </div>
+  <div class="col-3">
+    <label for="inputnama" class="form-label">Nama</label>
+    <input type="name" class="form-control" id="inputnama">
+  </div>
+  <div class="container-fluid">
+    Jenis kelamin:
+  </div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="gender" id="boy">
+  <label class="form-check-label" for="boy">
+    Laki laki
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="gender" id="girl" checked>
+  <label class="form-check-label" for="girl">
+    Perempuan
+  </label>
+</div>
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
